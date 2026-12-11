@@ -1,5 +1,3 @@
-# Home-Decor-Inventory-System
-C# console application for home décor inventory and custom order management.
 # Home Décor Inventory and Custom Order Management System
 
 ## Project Description
